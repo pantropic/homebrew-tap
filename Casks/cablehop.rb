@@ -2,10 +2,10 @@ cask "cablehop" do
   version "2.7"
   sha256 "e40a3ec695629b2032d279454a74c9845c4562f8cd3e116627bd118109525877"
 
-  url "https://github.com/negasonicteenagewarperson/Cablehop/releases/download/v#{version}/Cablehop-#{version}.dmg"
+  url "https://github.com/pantropic/Cablehop/releases/download/v#{version}/Cablehop-#{version}.dmg"
   name "Cablehop"
   desc "Move files to and from Android phones over USB or Wi-Fi"
-  homepage "https://negasonicteenagewarperson.github.io/Cablehop/"
+  homepage "https://pantropic.github.io/Cablehop/"
 
   livecheck do
     url :url
